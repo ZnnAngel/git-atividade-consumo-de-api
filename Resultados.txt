@@ -1,0 +1,65 @@
+=== ATIVIDADE PRÁTICA - CONSUMO DE API ===
+
+[XML] CEP 30140071:
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlcep>
+  <cep>30140-071</cep>
+  <logradouro>Rua dos Aimorés</logradouro>
+  <complemento>de 971/972 a 1399/1400</complemento>
+  <unidade></unidade>
+  <bairro>Boa Viagem</bairro>
+  <localidade>Belo Horizonte</localidade>
+  <uf>MG</uf>
+  <estado>Minas Gerais</estado>
+  <regiao>Sudeste</regiao>
+  <ibge>3106200</ibge>
+  <gia></gia>
+  <ddd>31</ddd>
+  <siafi>4123</siafi>
+</xmlcep>
+
+[CONSULTA DE 5 CEPS SEQUENCIAIS]
+
+CEP 30140071:
+{'cep': '30140-071', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 971/972 a 1399/1400', 'unidade': '', 'bairro': 'Boa Viagem', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+CEP 30140072:
+{'cep': '30140-072', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 1401/1402 a 1799/1800', 'unidade': '', 'bairro': 'Lourdes', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+CEP 30140073:
+{'cep': '30140-073', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 2761/2762 a 3299/3300', 'unidade': '', 'bairro': 'Barro Preto', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+CEP 30140074:
+{'cep': '30140-074', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 1801/1802 a 2369/2370', 'unidade': '', 'bairro': 'Lourdes', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+CEP 30140075:
+{'cep': '30140-075', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 531/532 a 969/970', 'unidade': '', 'bairro': 'Funcionários', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+[CONSULTA POR ENDEREÇO: Rua dos Aimores]
+{'cep': '30140-073', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 2761/2762 a 3299/3300', 'unidade': '', 'bairro': 'Barro Preto', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-071', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 971/972 a 1399/1400', 'unidade': '', 'bairro': 'Boa Viagem', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-076', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 2371/2372 a 2759/2760', 'unidade': '', 'bairro': 'Santo Agostinho', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-074', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 1801/1802 a 2369/2370', 'unidade': '', 'bairro': 'Lourdes', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-072', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 1401/1402 a 1799/1800', 'unidade': '', 'bairro': 'Lourdes', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-075', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 531/532 a 969/970', 'unidade': '', 'bairro': 'Funcionários', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-920', 'logradouro': 'Rua dos Aimorés', 'complemento': '66', 'unidade': 'Instituto de Patologia Clínica Hermes Pardini', 'bairro': 'Funcionários', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-904', 'logradouro': 'Rua dos Aimorés', 'complemento': '462', 'unidade': 'Edifício Manhatan', 'bairro': 'Funcionários', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-070', 'logradouro': 'Rua dos Aimorés', 'complemento': 'até 529/530', 'unidade': '', 'bairro': 'Funcionários', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+{'cep': '30140-078', 'logradouro': 'Rua dos Aimorés', 'complemento': 'de 3301/3302 ao fim', 'unidade': '', 'bairro': 'Barro Preto', 'localidade': 'Belo Horizonte', 'uf': 'MG', 'estado': 'Minas Gerais', 'regiao': 'Sudeste', 'ibge': '3106200', 'gia': '', 'ddd': '31', 'siafi': '4123'}
+
+[URL INVÁLIDA]
+Código de retorno: 404
+Texto da resposta:
+ <!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+<title>ViaCEP 404</title>
+<meta charset="utf-8"/>
+<style type="text/css">h1{color:#555;text-align:center;font-size:4em}h2,h3{color:#666;text-align:center;font-size:3em}h3{font-size:1.5em}</style>
+</head>
+<body>
+<h1>Http 404</h1>
+<h3>Página Não Encontrada</h3>
+<h3>{Not Found}</h3>
+</body>
+</html>
